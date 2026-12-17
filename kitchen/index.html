@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><script src="/foodflow-demo/demo.js"></script><meta name="viewport" content="width=device-width, initial-scale=1"><title>食忆 FoodMemory · 永润智配</title>
+<html lang="zh-CN"><meta charset="utf-8"><style>#cameraOrder,#image[type=file],#hub #upload{display:none!important}</style><script src="/foodflow-demo/demo.js"></script><meta name="viewport" content="width=device-width, initial-scale=1"><title>食忆 FoodMemory · 永润智配</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23061225'/%3E%3Cpath d='M16 3 29 10V23L16 30 3 23V10Z M3 10 16 17 29 10 M16 17V30' fill='none' stroke='%2320ebde' stroke-width='2'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;background:#061225;color:#eef7ff;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums;--a:#37eff5;--b:#304761;--w:#ffbc42}
@@ -5262,7 +5262,7 @@ void main() {
  <div id="diff">${m||"\u53EF\u4FEE\u6539\u9001\u8FBE\u65F6\u95F4\u3001\u5546\u54C1\u89C4\u683C\u548C\u6570\u91CF\uFF0C\u591A\u6761\u8981\u6C42\u7528\u9017\u53F7\u9694\u5F00\u3002"}</div></div>
  <div class="paneTools">${e("voiceEdit",sr("mic")+"\u8BED\u97F3\u6539\u5355")}${e("fillEdit","\u793A\u4F8B\u6307\u4EE4")}<i></i>${e("applyEdit","\u5E94\u7528\u5230\u8349\u7A3F"+sr("arrow"))}</div>
  </div></div>
- <div class="privacy">\u7A7A\u767D\u65F6\u70B9\u51FB\u300C\u667A\u80FD\u8BC6\u522B\u300D\u6253\u5F00\u6444\u50CF\u5934\uFF0C\u753B\u9762\u7A33\u5B9A\u540E\u81EA\u52A8\u53D1\u9001\u4E00\u5E27\u5230\u4E91\u7AEF\u3002\u8F93\u5165\u6587\u5B57\u3001\u4E0A\u4F20\u6587\u4EF6\u6216\u6539\u5355\u65F6\uFF0C\u76F8\u5173\u5185\u5BB9\u4F1A\u53D1\u9001\u81F3\u4E91\u7AEF\u3002\u8BED\u97F3\u7531\u6D4F\u89C8\u5668\u8F6C\u5199\u3002</div>
+ <div class="privacy">公网演示使用本地规则。请使用模拟文字订单，勿填真实资料。</div>
  <div class="reviewHead"><b>${sr("check")}\u5546\u54C1\u6838\u5BF9</b><span>${l.length} \u9879</span><p id="msg" role="status" class="warnText">${n(d)}</p></div>`}function nb({hub:n,inspect:e,recognize:t,apply:r,hasOrder:i,live:s=!1}){let o=document.createElement("dialog");o.id="orderCamera",o.setAttribute("aria-labelledby","cameraTitle"),o.innerHTML=`<div class="camHead"><h2 id="cameraTitle">${sr("camera")} ${s?"\u5B9E\u65F6\u8BC6\u522B\u91C7\u8D2D\u5355":"\u62CD\u7167\u8BC6\u522B\u91C7\u8D2D\u5355"}</h2><select hidden id="camChoice" aria-label="\u5207\u6362\u6444\u50CF\u5934"></select><button id="camClose" aria-label="\u5173\u95ED\u6444\u50CF\u5934">\xD7</button></div>
  <div class="camFrame"><video autoplay muted playsinline></video><canvas hidden></canvas><div class="camGuide"></div></div>
  <p id="camStatus" role="status">\u8BF7\u5141\u8BB8\u4F7F\u7528\u6444\u50CF\u5934\uFF0C\u5C06\u6574\u5F20\u8BA2\u5355\u653E\u5165\u753B\u9762\u3002</p>
